@@ -829,7 +829,6 @@ function Executor:_frame(parent, o)
         self:Themed(function()
             st.Color = self.C.Stroke
         end)
-        f.UIStroke = nil
     end
     local key = o.Color or "Section"
     self:Themed(function()
